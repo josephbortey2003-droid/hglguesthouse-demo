@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 120" role="img" aria-label="HGL Guest House">
+  <defs>
+    <radialGradient id="gb" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#bfe3ff"/><stop offset=".55" stop-color="#3a8be0"/><stop offset="1" stop-color="#1b5bb0"/></radialGradient>
+    <clipPath id="gc"><circle cx="110" cy="34" r="27"/></clipPath>
+  </defs>
+  <text x="27" y="62" font-family="Archivo Black, Arial Black, Arial" font-size="66" fill="#14a04a" letter-spacing="-2">H</text>
+  <circle cx="110" cy="34" r="27" fill="url(#gb)" stroke="#14a04a" stroke-width="5"/>
+  <g clip-path="url(#gc)" fill="none" stroke="#e8f4ff" stroke-width="1.6" opacity=".9">
+    <ellipse cx="110" cy="34" rx="11" ry="27"/><ellipse cx="110" cy="34" rx="21" ry="27"/>
+    <path d="M83 34h54M86 21h48M86 47h48"/>
+  </g>
+  <path d="M137 35 h-14 v9 h5 q-2 8 -9 10 l3 8 q14 -5 15 -27 z" fill="#14a04a"/>
+  <text x="139" y="62" font-family="Archivo Black, Arial Black, Arial" font-size="66" fill="#14a04a" letter-spacing="-2">L</text>
+  <text x="110" y="92" text-anchor="middle" font-family="Archivo Black, Arial Black, Arial" font-size="28" fill="#14a04a">GUEST</text>
+  <text x="110" y="118" text-anchor="middle" font-family="Archivo Black, Arial Black, Arial" font-size="28" fill="#14a04a">HOUSE</text>
+</svg>

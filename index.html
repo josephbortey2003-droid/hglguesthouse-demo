@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>HGL Guest House | East Legon, Accra · Home away from home</title>
+<meta name="description" content="HGL Guest House, America House area, East Legon, Accra. 15 minutes from Kotoka Airport, free airport pick-up, WiFi and DSTV, private bar and restaurant for guests, 24-hour security. Book direct on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Kaushan+Script&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* Brand from THEIR logo + flyers: green HGL wordmark (#14a04a), blue globe G (#1b5bb0), red slogan (#e1262d),
+   "Home away from Home" brush script. Layout adapted from Recents (template-library): left-aligned huge headline
+   with a softer second line, fanned stack of real photos, one strong accent; plus a direct-booking bar. Single light theme. */
+:root {
+  --green: #14a04a;
+  --green-deep: #0b5e2c;
+  --green-soft: #e8f6ed;
+  --blue: #1b5bb0;
+  --blue-soft: #e8f0fb;
+  --red: #e1262d;
+  --ink: #142019;
+  --mute: #5d6b62;
+  --line: #dfe9e2;
+  --paper: #ffffff;
+  --bg: #f6faf7;
+  --head: "Archivo Black", "Arial Black", system-ui, sans-serif;
+  --script: "Kaushan Script", "Segoe Script", cursive;
+  --text: "Inter", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 16px/1.6 var(--text); overflow-x: hidden; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 6px; }
+.wrap { max-width: 1220px; margin: 0 auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--head); font-weight: 400; letter-spacing: -.01em; }
+.script { font-family: var(--script); color: var(--green); font-weight: 400; letter-spacing: 0; }
+
+.demo { background: var(--green-deep); color: #fff; font-size: 13px; text-align: center; padding: 8px 12px; }
+
+header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 14px; }
+.top .logo img { width: 116px; height: auto; }
+.top nav { display: flex; gap: 26px; font-weight: 600; font-size: 15px; }
+.top nav a { text-decoration: none; }
+.top nav a:hover { color: var(--green); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 700 15px/1 var(--text); padding: 15px 22px; border-radius: 12px; border: 2px solid var(--green); background: var(--green); color: #fff; text-decoration: none; cursor: pointer; }
+.btn:hover { background: var(--green-deep); border-color: var(--green-deep); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn.ghost:hover { border-color: var(--ink); background: transparent; }
+.btn svg { width: 18px; height: 18px; }
+
+/* HERO (Recents) */
+.hero { display: grid; grid-template-columns: 1.05fr .95fr; gap: 40px; align-items: center; padding-block: 36px 40px; }
+.pill { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; font-size: 14px; color: var(--green-deep); background: var(--green-soft); padding: 8px 14px; border-radius: 999px; }
+.pill b { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(20,160,74,.2); }
+.hero h1 { font-size: clamp(44px, 6.6vw, 92px); line-height: .95; margin: 20px 0 18px; }
+.hero h1 .script { font-size: 1.12em; line-height: .8; display: inline-block; transform: rotate(-4deg); margin-right: .06em; }
+.hero h1 .soft { display: block; color: #8fa197; font-size: .4em; line-height: 1.1; margin-top: 14px; }
+.lede { font-size: 18px; color: var(--mute); max-width: 46ch; margin: 0 0 26px; }
+.ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+.stars { display: flex; align-items: center; gap: 10px; margin-top: 26px; font-size: 14px; color: var(--mute); }
+.stars b { font: 400 22px/1 var(--head); color: var(--ink); }
+.stars i { font-style: normal; color: #f2b01e; letter-spacing: 2px; }
+
+.fan { position: relative; height: 520px; }
+.fan figure { position: absolute; margin: 0; width: 64%; aspect-ratio: 4 / 3; border-radius: 22px; overflow: hidden; background: #ddd; box-shadow: 0 30px 60px rgba(11,94,44,.22); border: 6px solid #fff; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+.fan figure img { width: 100%; height: 100%; object-fit: cover; }
+.fan .f1 { left: 0; top: 70px; transform: rotate(-9deg); }
+.fan .f2 { left: 18%; top: 10px; transform: rotate(3deg); z-index: 2; }
+.fan .f3 { right: 0; top: 170px; transform: rotate(10deg); z-index: 3; }
+.fan:hover .f1 { transform: rotate(-12deg) translate(-14px, 6px); }
+.fan:hover .f3 { transform: rotate(13deg) translate(14px, 6px); }
+.tag { position: absolute; z-index: 4; left: 6%; bottom: 18px; background: #fff; border-radius: 16px; padding: 12px 16px; box-shadow: 0 14px 30px rgba(0,0,0,.14); display: flex; gap: 12px; align-items: center; font-weight: 600; font-size: 14px; }
+.tag span { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 12px; background: var(--blue); color: #fff; }
+.tag span svg { width: 20px; height: 20px; }
+.tag small { display: block; color: var(--mute); font-weight: 500; }
+
+/* booking bar */
+.book { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 14px; display: grid; grid-template-columns: repeat(4, 1fr) auto; gap: 10px; align-items: end; box-shadow: 0 18px 40px rgba(11,94,44,.08); }
+.book label { display: grid; gap: 6px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); padding: 6px 8px; }
+.book input, .book select { font: 500 16px/1.3 var(--text); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; background: var(--bg); }
+.book .btn { height: 52px; }
+.booknote { font-size: 13px; color: var(--mute); margin: 10px 4px 0; }
+
+section { padding-block: 92px; }
+.eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin: 0 0 12px; }
+h2 { font-size: clamp(32px, 4.2vw, 54px); line-height: 1; margin: 0; }
+h2 .soft { color: #9aa8a0; }
+.sub { color: var(--mute); max-width: 54ch; margin: 14px 0 0; font-size: 17px; }
+.head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 36px; }
+
+/* why us */
+.why { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.why div { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+.why div:first-child { grid-column: span 2; background: var(--green); color: #fff; border-color: var(--green); }
+.why div:first-child p { color: #dff3e6; }
+.why .ic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--green-soft); color: var(--green); margin-bottom: 14px; }
+.why div:first-child .ic { background: rgba(255,255,255,.18); color: #fff; }
+.why .ic svg { width: 22px; height: 22px; }
+.why b { display: block; font: 700 18px/1.25 var(--text); }
+.why p { margin: 6px 0 0; color: var(--mute); font-size: 15px; }
+
+/* rooms */
+.rooms { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.room { position: relative; margin: 0; border-radius: 22px; overflow: hidden; background: #ddd; aspect-ratio: 4 / 3.2; }
+.room img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.room:hover img { transform: scale(1.05); }
+.room figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(255,255,255,.94); border-radius: 12px; padding: 8px 12px; font-weight: 600; font-size: 14px; }
+.room.wide { grid-column: span 2; aspect-ratio: auto; }
+.room img { position: absolute; inset: 0; }
+
+/* pickup band */
+.pickup { background: var(--blue); color: #fff; border-radius: 32px; padding: 54px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 30px; align-items: center; position: relative; overflow: hidden; }
+.pickup::after { content: ""; position: absolute; right: -80px; top: -80px; width: 320px; height: 320px; border-radius: 50%; border: 40px solid rgba(255,255,255,.07); }
+.pickup h2 { color: #fff; }
+.pickup p { color: #d7e5f7; font-size: 18px; max-width: 46ch; margin: 14px 0 22px; }
+.pickup .btn { background: #fff; border-color: #fff; color: var(--blue); }
+.pickup .btn:hover { background: var(--green); border-color: var(--green); color: #fff; }
+.pickup ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; position: relative; z-index: 1; }
+.pickup li { background: rgba(255,255,255,.1); border-radius: 14px; padding: 14px 16px; font-weight: 600; }
+.pickup li small { display: block; font-weight: 500; color: #c7daf3; }
+
+/* reviews */
+.score { display: flex; align-items: baseline; gap: 14px; }
+.score b { font: 400 64px/1 var(--head); }
+.score span { color: var(--mute); }
+.quotes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+blockquote { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 26px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+blockquote p { margin: 0; font-size: 17px; line-height: 1.55; }
+blockquote cite { font-style: normal; font-weight: 700; font-size: 14px; color: var(--green-deep); }
+blockquote cite small { display: block; font-weight: 500; color: var(--mute); }
+
+/* tours */
+.tours { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 26px 30px; }
+.tours h3 { font-size: 24px; margin: 0 0 4px; }
+.tours p { margin: 0; color: var(--mute); }
+.flags { display: flex; gap: 8px; }
+.flags i { width: 40px; height: 40px; border-radius: 50%; display: block; box-shadow: 0 0 0 3px #fff, 0 4px 10px rgba(0,0,0,.12); }
+
+/* visit */
+.visit { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; }
+.lines { display: grid; gap: 10px; margin: 20px 0 26px; font-size: 17px; }
+.lines b { color: var(--green-deep); }
+.visit .pic { border-radius: 26px; overflow: hidden; aspect-ratio: 4 / 3; }
+.visit .pic img { width: 100%; height: 100%; object-fit: cover; }
+.socials { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; font-size: 14px; color: var(--mute); }
+.socials span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; }
+
+footer { background: var(--green-deep); color: #cfe6d7; padding-block: 40px 110px; margin-top: 30px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; align-items: center; }
+footer img { width: 110px; background: #fff; border-radius: 14px; padding: 8px 10px; }
+footer .script { color: #fff; font-size: 26px; }
+
+.dock { position: fixed; left: 0; right: 0; bottom: 0; display: none; gap: 8px; padding: 10px max(14px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(14px, env(safe-area-inset-left, 0px)); background: rgba(246,250,247,.95); backdrop-filter: blur(8px); border-top: 1px solid var(--line); z-index: 8; }
+.dock .btn { flex: 1; }
+
+@media (max-width: 1000px) {
+  .hero { grid-template-columns: 1fr; }
+  .fan { height: 400px; max-width: 560px; }
+  .why { grid-template-columns: repeat(2, 1fr); }
+  .book { grid-template-columns: repeat(2, 1fr); }
+  .book .btn { grid-column: span 2; }
+}
+@media (max-width: 760px) {
+  .top nav { display: none; }
+  .rooms { grid-template-columns: 1fr 1fr; }
+  .room.wide { grid-column: span 2; }
+  .quotes, .visit, .pickup { grid-template-columns: 1fr; }
+  .pickup { padding: 34px 24px; }
+  section { padding-block: 64px; }
+  .dock { display: flex; }
+  .fan { height: 330px; }
+  .tag { left: 0; }
+}
+@media (max-width: 480px) {
+  .why { grid-template-columns: 1fr; }
+  .why div:first-child { grid-column: auto; }
+  .book { grid-template-columns: 1fr; }
+  .book .btn { grid-column: auto; }
+  .rooms { grid-template-columns: 1fr; }
+  .room.wide { grid-column: auto; }
+  .fan { height: 290px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<div class="demo">Demo website made for HGL Guest House. Prices and final details to be confirmed by you.</div>
+
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="#top" id="top" aria-label="HGL Guest House home"><img src="img/logo.svg" alt="HGL Guest House" width="220" height="120"></a>
+    <nav aria-label="Sections"><a href="#why">Why HGL</a><a href="#rooms">Rooms</a><a href="#pickup">Airport pick-up</a><a href="#reviews">Reviews</a><a href="#visit">Find us</a></nav>
+    <a class="btn" href="#book">Book now</a>
+  </header>
+
+  <div class="hero">
+    <div>
+      <span class="pill"><b></b>East Legon · 15 min from Kotoka Airport</span>
+      <h1><span class="script">Home</span> away from home. <span class="soft">Affordable stays, unforgettable experience.</span></h1>
+      <p class="lede">Classy, quiet rooms in the America House area of East Legon, with free airport pick-up, fast WiFi, DSTV and our own bar and restaurant for guests.</p>
+      <div class="ctas">
+        <a class="btn" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Check your dates</a>
+        <a class="btn ghost" href="tel:+233245955533">Call 024 595 5533</a>
+      </div>
+      <div class="stars"><b>4.3</b><i>★★★★★</i><span>81 reviews on Google</span></div>
+    </div>
+    <div class="fan">
+      <figure class="f1"><img src="img/lounge.webp" alt="HGL lounge with black leather sofa and marble floor" width="1280" height="960"></figure>
+      <figure class="f2"><img src="img/room-green.webp" alt="Double room with green accents, desk and chairs" width="1400" height="884"></figure>
+      <figure class="f3"><img src="img/room-tv.webp" alt="Room with a large bed and wall TV unit" width="1080" height="810"></figure>
+      <div class="tag"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 16l20-6-4-2-6 2-6-4-2 1 4 5-4 1-2-1-1 1z"/></svg></span><div>Free airport pick-up<small>Kotoka, 15 minutes away</small></div></div>
+    </div>
+  </div>
+
+  <form class="book" id="book" aria-label="Check availability">
+    <label>Check-in<input type="date" name="in" required></label>
+    <label>Check-out<input type="date" name="out" required></label>
+    <label>Guests<select name="guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
+    <label>Airport pick-up<select name="pickup"><option>Yes, please</option><option>No, thanks</option></select></label>
+    <button class="btn" type="submit">Check availability</button>
+  </form>
+  <p class="booknote">Book direct with us on WhatsApp: we reply with your rate and confirm the room. No booking-site fees.</p>
+</div>
+
+<section id="why">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Why choose us</p><h2>Everything you need, <span class="soft">right where you need it.</span></h2></div></div>
+    <div class="why">
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div><b>Prime location in East Legon</b><p>On a major tarred road in the America House area, off Boundary Road, with easy access to key areas of Accra.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 16l20-6-4-2-6 2-6-4-2 1 4 5-4 1-2-1-1 1z"/></svg></div><b>Free airport pick-up</b><p>Kotoka International is just 15 minutes away.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="6" rx="2"/><path d="M5 11l2-5h10l2 5M7 17v2M17 17v2"/></svg></div><b>24/7 transport</b><p>Getting around Accra, any time of day.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M2 9a14 14 0 0120 0"/><circle cx="12" cy="19" r="1"/></svg></div><b>Fast WiFi &amp; DSTV</b><p>Stay connected and catch the match.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M17 3c-2 0-3 2-3 5s1 4 3 4v9"/></svg></div><b>Bar &amp; restaurant</b><p>Our own private bar and kitchen, for guests only.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><b>24-hour security</b><p>Rest easy, day and night.</p></div>
+      <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18v-6a3 3 0 013-3h12a3 3 0 013 3v6M3 18h18M3 14h18M7 9V6h10v3"/></svg></div><b>Classy, renovated rooms</b><p>Air-conditioned rooms with private bathrooms.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="rooms" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Rooms &amp; spaces</p><h2>Clean, calm and <span class="soft">made for rest.</span></h2></div><a class="btn ghost" href="#book">Ask about rates</a></div>
+    <div class="rooms">
+      <figure class="room wide"><img src="img/lounge2.webp" alt="Bright lounge with grey sofa, dining table and marble floor" loading="lazy"><figcaption>Guest lounge</figcaption></figure>
+      <figure class="room"><img src="img/room-dark.webp" alt="Double room with black and white decor" loading="lazy"><figcaption>Double room</figcaption></figure>
+      <figure class="room"><img src="img/room-twin.webp" alt="Twin room with two beds and green throws" loading="lazy"><figcaption>Twin room</figcaption></figure>
+      <figure class="room"><img src="img/room-blue.webp" alt="Room with a double bed, wardrobe and fridge" loading="lazy"><figcaption>Standard room</figcaption></figure>
+      <figure class="room"><img src="img/room-classic.webp" alt="Cosy double room with armchair" loading="lazy"><figcaption>Classic double</figcaption></figure>
+      <figure class="room wide"><img src="img/reception.webp" alt="Reception area" loading="lazy"><figcaption>Reception</figcaption></figure>
+      <figure class="room"><img src="img/room-white.webp" alt="Bright room with white wardrobe and air conditioning" loading="lazy"><figcaption>Air-conditioned rooms</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="pickup" style="padding-top:0">
+  <div class="wrap">
+    <div class="pickup">
+      <div>
+        <p class="eyebrow" style="color:#bcd5f5">Arriving in Accra?</p>
+        <h2>Land at Kotoka. <br>We'll take it from there.</h2>
+        <p>Send us your flight details and we'll meet you at the airport, free, and bring you straight to your room.</p>
+        <a class="btn" href="#book">Book with pick-up</a>
+      </div>
+      <ul>
+        <li>15 minutes from the airport<small>Kotoka International Airport</small></li>
+        <li>Free airport pick-up<small>For our guests</small></li>
+        <li>24/7 transport<small>Wherever you need to go in Accra</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><p class="eyebrow">Guest reviews</p><h2>Guests feel at home.</h2></div><div class="score"><b>4.3</b><span>★ · 81 reviews on Google</span></div></div>
+    <div class="quotes">
+      <blockquote><p>"As a business traveler, I found HGL Guest House very comfortable and reliable. Quiet environment, good hospitality, and easy access to key areas in Accra."</p><cite>Cosmos A.<small>Google review</small></cite></blockquote>
+      <blockquote><p>"HGL Guest House gives a home-away-from-home experience. The atmosphere is serene, the rooms are classy, and the service is impressive."</p><cite>Jimmy<small>Google review</small></cite></blockquote>
+      <blockquote><p>"Very good location and good value for money."</p><cite>Frédéric M.<small>Google review · business trip</small></cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="tours">
+      <div><h3>Exploring West Africa?</h3><p>Ask about trips with our partner <b>Tour with Africa</b>: Ghana, Togo, Benin and Côte d'Ivoire.</p></div>
+      <div class="flags" aria-label="Ghana, Togo, Benin, Côte d'Ivoire">
+        <i style="background:linear-gradient(#ce1126 0 33%,#fcd116 33% 66%,#006b3f 66%)"></i>
+        <i style="background:linear-gradient(#006a4e 0 20%,#ffce00 20% 40%,#006a4e 40% 60%,#ffce00 60% 80%,#006a4e 80%)"></i>
+        <i style="background:linear-gradient(90deg,#008751 0 40%,transparent 40%),linear-gradient(#fcd116 0 50%,#e8112d 50%)"></i>
+        <i style="background:linear-gradient(90deg,#f77f00 0 33%,#fff 33% 66%,#009e60 66%)"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:20px">
+  <div class="wrap visit">
+    <div>
+      <p class="eyebrow">Find us</p>
+      <h2>36 Nii Afutu Tsure Ave, <span class="soft">East Legon.</span></h2>
+      <div class="lines">
+        <span>📍 Off Boundary Road, America House area, East Legon, Accra · <b>GD-186-8265</b></span>
+        <span>📞 <b>024 595 5533</b> · <b>054 123 1508</b></span>
+      </div>
+      <div class="ctas">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=HGL%20Guest%20House%20East%20Legon%20Accra" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="tel:+233245955533">Call us</a>
+      </div>
+      <div class="socials"><span>Facebook · hgltourafrica</span><span>Instagram · hgltourafricaofficial</span><span>TikTok · hgl4u</span></div>
+    </div>
+    <div class="pic"><img src="img/corridor.webp" alt="Clean, bright hallway inside HGL Guest House" loading="lazy"></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><img src="img/logo.svg" alt="HGL Guest House" width="220" height="120"><span class="script">Home away from home</span><span>East Legon, Accra · 024 595 5533</span></div></footer>
+
+<div class="dock">
+  <a class="btn" href="#book">Book now</a>
+  <a class="btn ghost" href="tel:+233245955533">Call</a>
+</div>
+
+<script>
+(() => {
+  const f = document.getElementById('book');
+  const iso = d => d.toISOString().slice(0, 10);
+  const t = new Date(); f.in.min = iso(t); f.out.min = iso(t);
+  f.in.addEventListener('change', () => { f.out.min = f.in.value; if (f.out.value && f.out.value <= f.in.value) f.out.value = ''; });
+  const fmt = v => new Date(v + 'T00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const nights = Math.round((new Date(f.out.value) - new Date(f.in.value)) / 864e5);
+    let msg = 'Hello HGL Guest House! I would like to book a room.\n\nCheck-in: ' + fmt(f.in.value) + '\nCheck-out: ' + fmt(f.out.value);
+    if (nights > 0) msg += ' (' + nights + (nights === 1 ? ' night' : ' nights') + ')';
+    msg += '\nGuests: ' + f.guests.value + '\nAirport pick-up: ' + f.pickup.value + '\n\nPlease send me the rate and availability. Thank you!';
+    window.open('https://wa.me/233245955533?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>
